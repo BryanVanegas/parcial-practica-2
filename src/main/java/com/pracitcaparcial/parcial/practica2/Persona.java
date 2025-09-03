@@ -10,20 +10,38 @@ package com.pracitcaparcial.parcial.practica2;
  */
 public class Persona {
     
-    private int id;
+    private int cedula;
     private String nombre;
+    private String apellido;
 
-    public Persona(int id, String nombre) {
-        this.id = id;
+    public Persona(int cedula, String nombre, String apellido) {
+        this.cedula = cedula;
         this.nombre = nombre;
+        this.apellido = apellido;
     }
     
-    public String identificarPersona(int id) {
-        if (id == this.id) {
-            return "La persona coindide. Bienvenido " + this.nombre;
+    public String identificarPersona(int cedula) {
+        if (cedula == this.cedula) {
+            return "La persona coindide. Bienvenido " + this.nombre + " " + this.apellido;
         } else {
             return "El id no coincide con la persona.";
         }
+    }
+
+    public int getCedula() {
+        return cedula;
+    }
+
+    public void setCedula(int cedula) {
+        this.cedula = cedula;
+    }
+
+    public String getApellido() {
+        return apellido;
+    }
+
+    public void setApellido(String apellido) {
+        this.apellido = apellido;
     }
     
 }
