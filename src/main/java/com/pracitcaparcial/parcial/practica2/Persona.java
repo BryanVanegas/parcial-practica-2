@@ -10,4 +10,30 @@ package com.pracitcaparcial.parcial.practica2;
  */
 public class Persona {
     
+    private int cedula;
+    private String apellido;
+
+    public Persona(int cedula, String apellido) {
+        this.cedula = cedula;
+        this.apellido = apellido;
+    }
+
+    public int getCedula() {
+        return cedula;
+    }
+
+    public void setCedula(int cedula) {
+        this.cedula = cedula;
+    }
+
+    public String getApellido() {
+        return apellido;
+    }
+
+    public void setApellido(String apellido) {
+        this.apellido = apellido;
+    }
+    
+    
+    
 }
